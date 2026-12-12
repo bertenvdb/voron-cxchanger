@@ -1,0 +1,14 @@
+name: Improvement or question
+description: Propose a change or ask about the design
+labels: [triage]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: Proposal or question
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer

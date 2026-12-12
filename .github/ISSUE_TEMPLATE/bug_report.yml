@@ -1,0 +1,22 @@
+name: Bug report
+description: A part that does not fit, a wrong BOM line, a broken file or config
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Include the file or page, what you expected and what you got. Photos help.
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer
+      placeholder: Voron 2.4 350
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or date of the files you used
