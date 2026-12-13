@@ -31,6 +31,7 @@ A 5-tool hotend changer with **rear docks** for the Voron 2.4 and derived printe
 |---|---|
 | [`cad`](cad) | Head, docks, rear gantry, rear panel, fanny pack |
 | [`stl`](stl) | Printable meshes |
+| [`bom`](bom) | Bill of materials as CSV |
 | [`firmware`](firmware) | Klipper reference configuration |
 | [`builds`](builds) | Personal build logs. Not part of the design |
 
