@@ -9,7 +9,7 @@ Last update: 2026-12-13. Phases follow the [build plan](https://github.com/berte
 
 ## Open decisions
 
-- [ ] X carriage: own 11 mm carriage with Cartographer mount (proposed), or TAP as in the source
+- [ ] Probe and X carriage: own carriage with Cartographer (current plan), or keep TAP, which the front rail design is built around
 - [ ] Crossbar mount: minimal3dp rail supports on stock idlers (proposed), or idlers with an integrated mount
 - [ ] Sixth heater channel (spare heater output of the Spider proposed)
 - [ ] 24 V power supply: which one is in the printer, and is it big enough

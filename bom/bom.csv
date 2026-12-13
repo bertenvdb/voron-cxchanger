@@ -32,7 +32,7 @@ Head: cooling and sensors,2510 fan 24 V (heatsink),1,No,
 Head: cooling and sensors,4020 blower 24 V (part cooling),1,No,
 Head: cooling and sensors,Micro switch (filament / pickup detection),1,No,Upstream uses an Omron type
 Head: cooling and sensors,Cartographer probe,1,No,Replaces the eddy probe in the CAD; mounted on the X carriage
-X carriage (being designed),"Printed carriage: 11 mm stand-off, belt anchors, Cartographer mount",1,No,Hardware follows from the design
+X carriage (being designed),"Printed carriage: TAP-equivalent depth, belt anchors, Cartographer mount",1,No,Not needed if TAP is kept; hardware follows from the design
 Hotend modules (6x),"Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock",6,No,
 Hotend modules (6x),Socket head screw M3 x 22,12,No,
 Hotend modules (6x),"Socket head screw M3 x 10, ferromagnetic (12.9)",12,No,Docking hooks; stainless will not hold
