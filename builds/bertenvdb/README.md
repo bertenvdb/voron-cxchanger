@@ -12,9 +12,10 @@ Personal build log. Status: [status.md](status.md).
 
 | Topic | Choice |
 |---|---|
-| Changer | CxChanger 6.11, Funssor CNC kit, 5 tools, rear docks |
-| Toolhead cable | LDO USB umbilical |
+| Changer | CxChanger 6.11, Funssor CNC kit (pre-ordered), 6 tools, front docks; rear docks only if the front bothers |
+| Toolhead cable | LDO USB umbilical, rear right A/B drive, one piece through the Z chain; no connector on the gantry |
 | Probe | Cartographer, own mount |
 | Tool electronics | FYSETC Chameleon X5 in the fanny pack |
-| Filament sensors | 5x Omron D2F microswitch with bearing ball, in the fanny pack |
-| Rear wall | PC4-M6 only, cables pass through holes, no electrical connectors |
+| Filament sensors | 6x Omron D2F microswitch with bearing ball, in the fanny pack |
+| Rear wall | 6x PC4-M6, tool cables pass through holes, no electrical connectors |
+| Planning | One-week sprints, no target date |

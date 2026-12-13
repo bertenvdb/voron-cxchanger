@@ -31,31 +31,39 @@ Head: fasteners,M4 hex standoff 14 mm,1,Check,
 Head: cooling and sensors,2510 fan 24 V (heatsink),1,No,
 Head: cooling and sensors,4020 blower 24 V (part cooling),1,No,
 Head: cooling and sensors,Micro switch (filament / pickup detection),1,No,Upstream uses an Omron type
-Head: cooling and sensors,Cartographer probe,1,No,Replaces the eddy probe in the CAD; mount to be designed
-Hotend modules (5x),"Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock",5,No,
-Hotend modules (5x),Socket head screw M3 x 22,10,No,
-Hotend modules (5x),"Socket head screw M3 x 10, ferromagnetic (12.9)",10,No,Docking hooks; stainless will not hold
-Hotend modules (5x),M3 nut,20,No,
-Hotend modules (5x),N52 magnet 6 x 4,15,No,
-Hotend modules (5x),Round head pin 3 x 4 (coupling balls),15,No,
-Hotend modules (5x),PTFE tube ID 2 / OD 4,,No,Length follows from routing
-"USB-C and PC4-M6 per module (from external listing, unverified)",USB-C breakout board,5,No,Exact board not named by the designer
-"USB-C and PC4-M6 per module (from external listing, unverified)","USB-C cable, screw lock, e-marked 5 A",5,No,Length follows from routing
-"USB-C and PC4-M6 per module (from external listing, unverified)",PC4-M6 fitting,5,No,
-"USB-C and PC4-M6 per module (from external listing, unverified)",M6 heat-set insert,5,No,Only for the heat-set insert variant
-"Docks (5x), final design open","Round head pin with M3 female thread, OD 5, length 18-20",5,No,Sources disagree: 18 (upstream BOM) or 20 (upstream README)
-"Docks (5x), final design open",N52 magnet 6 x 4,5,No,
-"Docks (5x), final design open",2510 fan 24 V (dock cooling),5,No,Enclosed printer
-"Docks (5x), final design open","Silicone strip 10 x 2 mm, about 100 mm",1,No,Nozzle plugs
-"Docks (5x), final design open",Mounting hardware,,No,Follows from the rear dock design
+Head: cooling and sensors,Cartographer probe,1,No,Replaces the eddy probe in the CAD; mounted on the X carriage
+X carriage (being designed),"Printed carriage: 11 mm stand-off, belt anchors, Cartographer mount",1,No,Hardware follows from the design
+Hotend modules (6x),"Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock",6,No,
+Hotend modules (6x),Socket head screw M3 x 22,12,No,
+Hotend modules (6x),"Socket head screw M3 x 10, ferromagnetic (12.9)",12,No,Docking hooks; stainless will not hold
+Hotend modules (6x),M3 nut,24,No,
+Hotend modules (6x),N52 magnet 6 x 4,18,No,
+Hotend modules (6x),Round head pin 3 x 4 (coupling balls),18,No,
+Hotend modules (6x),PTFE tube ID 2 / OD 4,,No,Length follows from routing
+USB-C and tube coupling per module (module design open),USB-C breakout board,6,No,Board of the external module design is not named
+USB-C and tube coupling per module (module design open),"USB-C cable, screw lock, e-marked 5 A",6,No,Length follows from routing
+USB-C and tube coupling per module (module design open),ECAS04 push-in collet with retaining clip,6,No,Proposed; needs its own seat in the module
+USB-C and tube coupling per module (module design open),PC4-M6 fitting and M6 heat-set insert,6,No,Only if the module keeps PC4-M6 instead of ECAS04
+Front rail on the gantry (350),"2020 extrusion, 400 mm",1,No,Ends square and deburred
+Front rail on the gantry (350),Button head screw M5 x 40,4,No,Replace four M5 x 16 on the stock gantry; for the minimal3dp supports
+Front rail on the gantry (350),"Button head screw M5, rail clamp",4,No,Length follows from the T-nut and profile
+Front rail on the gantry (350),T-nut M5 for 2020,4,No,
+Front rail on the gantry (350),"Washer M5, max. 10 mm outside",4,No,
+"Docks (6x), design open","Round head pin with M3 female thread, OD 5, length 18-20",6,No,Sources disagree: 18 (upstream BOM) or 20 (upstream README)
+"Docks (6x), design open",N52 magnet 6 x 4,6,No,
+"Docks (6x), design open",2510 fan 24 V (dock cooling),6,No,Enclosed printer
+"Docks (6x), design open","Silicone strip 10 x 2 mm, about 120 mm",1,No,Nozzle plugs
+"Docks (6x), design open","Dock screws, inserts and T-nuts",,No,Follows from the dock design
 Toolhead electronics,USB toolboard with its own umbilical,1,No,Nitehawk-36 or Nitehawk SB v2; neither fit checked in CAD
-Rear wall panel (being designed),PC4-M6 fitting,5,No,
+Rear wall panel (being designed),PC4-M6 fitting,6,No,
 Rear wall panel (being designed),"Grommet or brush for the cable holes, with strain relief",,No,Follows from the panel design
-Fanny pack (being designed),FYSETC Chameleon X5 tool controller,1,No,Five heater outputs and five thermistor inputs
-Fanny pack (being designed),Omron D2F microswitch (filament sensor),5,No,"Suggested: D2F-01F, gold contacts and low operating force"
-Fanny pack (being designed),Bearing ball for the filament sensor,5,No,Diameter follows from the sensor housing design
-Fanny pack (being designed),PC4-M6 fitting,5,No,
+Fanny pack (being designed),FYSETC Chameleon X5 tool controller,1,No,Five heater outputs and five thermistor inputs: tools 1 to 5
+Fanny pack (being designed),Omron D2F microswitch (filament sensor),6,No,"Suggested: D2F-01F, gold contacts and low operating force"
+Fanny pack (being designed),Bearing ball for the filament sensor,6,No,Diameter follows from the sensor housing design
+Fanny pack (being designed),PC4-M6 fitting,6,No,
 Fanny pack (being designed),XT60 panel connector (24 V),1,No,
 Fanny pack (being designed),USB-C panel socket,1,No,
 Fanny pack (being designed),"Fuse for the 24 V feed, at the power supply",1,No,Size it to the wire
-Nozzle offset calibration (open),"XY/Z offset calibrator for 5 nozzles: switch or ball probe, or camera",1,No,Not chosen. Cartographer does not measure XY offsets between tools
+Sixth tool and power (open),Sixth heater and thermistor channel,1,No,Proposed: a spare output of the mainboard
+Sixth tool and power (open),24 V power supply with headroom for six heaters,1,No,6 x 48 W = 288 W; a 200 W LRS-200-24 is too small
+Nozzle offset calibration (open),"XY/Z offset calibrator for 6 nozzles: switch or ball probe, or camera",1,No,Not chosen. Cartographer does not measure XY offsets between tools

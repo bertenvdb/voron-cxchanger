@@ -43,6 +43,17 @@ Where every collected file came from. All copied sources are GPL-3.0.
 | `cad/dock/two-station-module/fan-retainer-right.step` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-right.step` | front-mounted prototype |
 | `cad/dock/two-station-module/fan-retainer-right.FCStd` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-right.FCStd` | FreeCAD source |
 | `cad/dock/two-station-module/notes.md` | `m3dp/cad/printed-6.11/voron-integration/dock/modular-dock-notes.md` | unchanged; its relative links refer to files in the source repo |
+| `cad/dock/front-rail/front-rail-support-left.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.step` | never printed or tested |
+| `cad/dock/front-rail/front-rail-support-left.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.FCStd` | FreeCAD source |
+| `stl/dock/front-rail-support-left.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.stl` |  |
+| `cad/dock/front-rail/front-rail-support-right.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.step` | never printed or tested |
+| `cad/dock/front-rail/front-rail-support-right.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.FCStd` | FreeCAD source |
+| `stl/dock/front-rail-support-right.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.stl` |  |
+| `cad/dock/front-rail/front-gantry-fit-coupon.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.step` | never printed or tested |
+| `cad/dock/front-rail/front-gantry-fit-coupon.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.FCStd` | FreeCAD source |
+| `stl/coupons/front-gantry-fit-coupon.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.stl` |  |
+| `cad/dock/front-rail/notes.md` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-notes.md` | unchanged; the scripts it mentions are in the source repo |
+| `cad/dock/front-rail/REFERENCE-ATTRIBUTION.md` | `m3dp/cad/printed-6.11/voron-integration/rail/REFERENCE-ATTRIBUTION.md` | unchanged; the supports are built on [VoronDesign/Voron-2](https://github.com/VoronDesign/Voron-2) geometry (GPL-3.0) |
 | `stl/hotend-module/hotend-holder.stl` | `stl/hotend-holder.stl` | unmodified upstream geometry |
 | `stl/dock/two-station-dock.stl` | `stl/two-station-dock.stl` |  |
 | `stl/dock/fan-retainer-left.stl` | `stl/fan-retainer-left.stl` |  |
@@ -62,27 +73,28 @@ Where every collected file came from. All copied sources are GPL-3.0.
 |---|---|---|
 | `cad/toolhead/experimental/top-magnet-plate-test-revision.step` | [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | marked as a test revision by its author; names translated to English |
 | `cad/toolhead/experimental/swing-arm-layout2-front-cutout.step` | [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | variant; names translated to English |
-| `cad/gantry-rear/cnc-xy-plates/rear-universal-carbon-aluminium.step` | `Rear-Mounted-CNC-Version/Rear CNC Carbon Fiber and Aluminum Universal.step` | names translated to English |
-| `cad/gantry-rear/cnc-xy-plates/rear-upper-left-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Left M3.step` | names translated to English |
-| `cad/gantry-rear/cnc-xy-plates/rear-upper-right-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Right M3.step` | names translated to English |
-| `cad/gantry-rear/cnc-xy-plates/rear-lower-left-m3-variant-1.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 1).step` | names translated to English |
-| `cad/gantry-rear/cnc-xy-plates/rear-lower-left-m3-variant-2.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 2).step` | names translated to English |
-| `cad/reference/rear-gantry-assembly-250.step` | [rear-variant `.7z` archive](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AFsb%E5%A4%96%E5%A3%B3%E7%89%88%E6%9C%AC.7z), the only STEP file inside | 250-size gantry, no docks; names translated to English |
-| `stl/gantry-rear/rear-printed-parts.stl` | [original file (Chinese name)](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF%E5%AE%8C%E6%95%B4%E5%85%A8%E5%A5%97%20%E4%BF%AE%E5%A4%8D%E7%89%88%E6%9C%AC.stl) | 15 separate bodies, unlabelled |
+| `alternatives/rear-docks/cad/cnc-xy-plates/rear-universal-carbon-aluminium.step` | `Rear-Mounted-CNC-Version/Rear CNC Carbon Fiber and Aluminum Universal.step` | names translated to English |
+| `alternatives/rear-docks/cad/cnc-xy-plates/rear-upper-left-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Left M3.step` | names translated to English |
+| `alternatives/rear-docks/cad/cnc-xy-plates/rear-upper-right-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Right M3.step` | names translated to English |
+| `alternatives/rear-docks/cad/cnc-xy-plates/rear-lower-left-m3-variant-1.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 1).step` | names translated to English |
+| `alternatives/rear-docks/cad/cnc-xy-plates/rear-lower-left-m3-variant-2.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 2).step` | names translated to English |
+| `alternatives/rear-docks/cad/rear-gantry-assembly-250.step` | [rear-variant `.7z` archive](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AFsb%E5%A4%96%E5%A3%B3%E7%89%88%E6%9C%AC.7z), the only STEP file inside | 250-size gantry, no docks; names translated to English |
+| `alternatives/rear-docks/stl/rear-printed-parts.stl` | [original file (Chinese name)](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF%E5%AE%8C%E6%95%B4%E5%85%A8%E5%A5%97%20%E4%BF%AE%E5%A4%8D%E7%89%88%E6%9C%AC.stl) | 15 separate bodies, unlabelled |
 
 ## Derived here
 
 | File | Derived from |
 |---|---|
 | `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
-| `firmware/klipper/reference/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
+| `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
 
 ## Looked at, not copied
 
 | Source | Why |
 |---|---|
+| [Printables: CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn | Crossbar bracket for six tools on "Chunky Alpaca" front idlers. No license shown on the page; link only |
 | [MakerWorld cx330MOD, USB-C + Bowden module](https://makerworld.com/en/models/3136895-multi-color-hotend-module-for-heat-exchanger-cx330) | CC BY-NC-SA, so not redistributed here. Needed for this build |
 | [windy0220/VoronTrident-MultiHotend](https://github.com/windy0220/VoronTrident-MultiHotend) @ `5296535` | No license file. Five-tool Klipper config for the USB-C modules |
 | [Twenty-oz/The-Mothership](https://github.com/Twenty-oz/The-Mothership) @ `0b962dd` | Only a README and placeholders; no license |
-| [alans3dlab/toolhead-350-changer](https://github.com/alans3dlab/toolhead-350-changer) @ `2833417` | Dock is fixed to the frame at the top front, not at the rear |
+| [alans3dlab/toolhead-350-changer](https://github.com/alans3dlab/toolhead-350-changer) @ `2833417` | Dock is fixed to the frame, not to the gantry |
 | [jaak0b/Ronin](https://github.com/jaak0b/Ronin) @ `88ff8c3` | Own coupling and backplate; nothing interchanges with CxChanger |
