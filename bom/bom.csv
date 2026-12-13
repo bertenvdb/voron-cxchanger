@@ -52,7 +52,8 @@ Toolhead electronics,USB toolboard with its own umbilical,1,No,Nitehawk-36 or Ni
 Rear wall panel (being designed),PC4-M6 fitting,5,No,
 Rear wall panel (being designed),"Grommet or brush for the cable holes, with strain relief",,No,Follows from the panel design
 Fanny pack (being designed),FYSETC Chameleon X5 tool controller,1,No,Five heater outputs and five thermistor inputs
-Fanny pack (being designed),Filament sensor,5,No,Model to be confirmed
+Fanny pack (being designed),Omron D2F microswitch (filament sensor),5,No,"Suggested: D2F-01F, gold contacts and low operating force"
+Fanny pack (being designed),Bearing ball for the filament sensor,5,No,Diameter follows from the sensor housing design
 Fanny pack (being designed),PC4-M6 fitting,5,No,
 Fanny pack (being designed),XT60 panel connector (24 V),1,No,
 Fanny pack (being designed),USB-C panel socket,1,No,

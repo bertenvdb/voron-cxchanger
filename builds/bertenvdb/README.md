@@ -16,5 +16,5 @@ Personal build log. Status: [status.md](status.md).
 | Toolhead cable | LDO USB umbilical |
 | Probe | Cartographer, own mount |
 | Tool electronics | FYSETC Chameleon X5 in the fanny pack |
-| Filament sensors | 5x DF2, in the fanny pack |
+| Filament sensors | 5x Omron D2F microswitch with bearing ball, in the fanny pack |
 | Rear wall | PC4-M6 only, cables pass through holes, no electrical connectors |

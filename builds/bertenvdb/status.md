@@ -10,7 +10,7 @@ Last update: 2026-12-13. Phases follow the [build plan](https://github.com/berte
 ## Open decisions
 
 - [ ] Second toolboard for the new head, so the StealthBurner stays complete as fallback (Nitehawk-36 proposed)
-- [ ] Exact filament sensor model
+- [ ] Exact D2F variant and ball diameter (D2F-01F suggested)
 
 ## Done
 
