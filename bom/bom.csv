@@ -1,0 +1,60 @@
+group,item,qty,in_funssor_kit,note
+Head: CNC mechanism,"Back plate, CNC",1,Visible,
+Head: CNC mechanism,"Swing lever outer, CNC",1,Visible,
+Head: CNC mechanism,"Swing lever inner, CNC",1,Visible,
+Head: CNC mechanism,"Cover left, CNC",1,Visible,
+Head: CNC mechanism,"Cover right, CNC",1,Visible,
+Head: CNC mechanism,"Top magnet plate, CNC",1,Check,
+Head: CNC mechanism,"Spring support plate, CNC",1,Check,
+Head: drive,36T extruder drive gear,2,Visible,CAD shows 3; the third belongs to the printed-arm alternative
+Head: drive,Compression spring,1,Visible,
+Head: drive,Dowel pin 1.5 x 5 (coupling grooves),6,Visible,
+Head: drive,HGX 17T-44T compound gear,1,Check,
+Head: drive,Dowel pin 3 x 16,2,Check,
+Head: drive,Dowel pin 3 x 24,1,Check,
+Head: drive,Bearing MR63ZZ 3 x 6 x 2.5,3,Check,
+Head: drive,Bearing 683ZZ 3 x 7 x 3,2,Check,CAD count includes both arm alternatives
+Head: drive,N52 magnet 6 x 4,3,Check,Conflict: ers-ye BOM lists 2x 6 x 6 in the back plate. Measure the pockets
+Head: drive,NEMA14 36 mm pancake stepper,1,No,
+Head: fasteners,Button head screw M3 x 22,4,Check,
+Head: fasteners,Button head screw M3 x 16,1,Check,
+Head: fasteners,Countersunk screw M3 x 16,1,Check,
+Head: fasteners,Socket head screw M3 x 15,2,Check,
+Head: fasteners,Socket head screw M3 x 8,2,Check,CAD count includes both arm alternatives
+Head: fasteners,Socket head screw M2.5 x 14,2,Check,
+Head: fasteners,M3 nut,3,Check,
+Head: fasteners,Washer 3.2 x 6 x 0.5,2,Check,CAD count includes both arm alternatives
+Head: fasteners,M4 lock nut,1,Check,
+Head: fasteners,M4 hollow bolt (spring rod),1,Check,
+Head: fasteners,M4 hex standoff 10 mm,2,Check,
+Head: fasteners,M4 hex standoff 14 mm,1,Check,
+Head: cooling and sensors,2510 fan 24 V (heatsink),1,No,
+Head: cooling and sensors,4020 blower 24 V (part cooling),1,No,
+Head: cooling and sensors,Micro switch (filament / pickup detection),1,No,Upstream uses an Omron type
+Head: cooling and sensors,Cartographer probe,1,No,Replaces the eddy probe in the CAD; mount to be designed
+Hotend modules (5x),"Bambu P1 style hotend: heatsink, heatbreak + nozzle, heater, thermistor, sock",5,No,
+Hotend modules (5x),Socket head screw M3 x 22,10,No,
+Hotend modules (5x),"Socket head screw M3 x 10, ferromagnetic (12.9)",10,No,Docking hooks; stainless will not hold
+Hotend modules (5x),M3 nut,20,No,
+Hotend modules (5x),N52 magnet 6 x 4,15,No,
+Hotend modules (5x),Round head pin 3 x 4 (coupling balls),15,No,
+Hotend modules (5x),PTFE tube ID 2 / OD 4,,No,Length follows from routing
+"USB-C and PC4-M6 per module (from external listing, unverified)",USB-C breakout board,5,No,Exact board not named by the designer
+"USB-C and PC4-M6 per module (from external listing, unverified)","USB-C cable, screw lock, e-marked 5 A",5,No,Length follows from routing
+"USB-C and PC4-M6 per module (from external listing, unverified)",PC4-M6 fitting,5,No,
+"USB-C and PC4-M6 per module (from external listing, unverified)",M6 heat-set insert,5,No,Only for the heat-set insert variant
+"Docks (5x), final design open","Round head pin with M3 female thread, OD 5, length 18-20",5,No,Sources disagree: 18 (upstream BOM) or 20 (upstream README)
+"Docks (5x), final design open",N52 magnet 6 x 4,5,No,
+"Docks (5x), final design open",2510 fan 24 V (dock cooling),5,No,Enclosed printer
+"Docks (5x), final design open","Silicone strip 10 x 2 mm, about 100 mm",1,No,Nozzle plugs
+"Docks (5x), final design open",Mounting hardware,,No,Follows from the rear dock design
+Toolhead electronics,USB toolboard with its own umbilical,1,No,Nitehawk-36 or Nitehawk SB v2; neither fit checked in CAD
+Rear wall panel (being designed),PC4-M6 fitting,5,No,
+Rear wall panel (being designed),"Grommet or brush for the cable holes, with strain relief",,No,Follows from the panel design
+Fanny pack (being designed),FYSETC Chameleon X5 tool controller,1,No,Five heater outputs and five thermistor inputs
+Fanny pack (being designed),Filament sensor,5,No,Model to be confirmed
+Fanny pack (being designed),PC4-M6 fitting,5,No,
+Fanny pack (being designed),XT60 panel connector (24 V),1,No,
+Fanny pack (being designed),USB-C panel socket,1,No,
+Fanny pack (being designed),"Fuse for the 24 V feed, at the power supply",1,No,Size it to the wire
+Nozzle offset calibration (open),"XY/Z offset calibrator for 5 nozzles: switch or ball probe, or camera",1,No,Not chosen. Cartographer does not measure XY offsets between tools
