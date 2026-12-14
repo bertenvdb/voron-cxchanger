@@ -1,18 +1,20 @@
 # Status
 
-Last update: 2026-12-13. Phases follow the [build plan](https://github.com/bertenvdb/voron-cxchanger/wiki/Build-plan).
+Last update: 2026-12-14. Phases follow the [build plan](https://github.com/bertenvdb/voron-cxchanger/wiki/Build-plan).
 
 ## Now
 
 - [ ] Draw the rear wall panel (6x PC4-M6)
 - [ ] Draw the fanny pack
+- [ ] Draw the bottom part of the dock
+- [ ] Complete the BOM with the hardware for the crossbar and the dock
 
 ## Open decisions
 
-- [ ] Probe and X carriage: own carriage with Cartographer (current plan), or keep TAP, which the front rail design is built around
-- [ ] Crossbar mount: minimal3dp rail supports on stock idlers (proposed), or idlers with an integrated mount
-- [ ] Sixth heater channel (spare heater output of the Spider proposed)
-- [ ] 24 V power supply: which one is in the printer, and is it big enough
+- [ ] Probe and X carriage: own carriage with Cartographer (current plan), or keep TAP
+- [ ] Dock spacing: about 31 mm per station; check neighbour clearance with the USB-C module
+- [ ] Eight positions in the rear panel and fanny pack, or six
+- [ ] License of the Printables crossbar and dock sources
 - [ ] Second toolboard for the new head, so the StealthBurner stays complete as fallback (Nitehawk-36 proposed)
 - [ ] ECAS04 instead of PC4-M6 on the modules (proposed)
 - [ ] Exact D2F variant and ball diameter (D2F-01F suggested)
@@ -22,6 +24,10 @@ Last update: 2026-12-13. Phases follow the [build plan](https://github.com/berte
 - [x] Compare sources and collect them in this repository
 - [x] Pre-order the Funssor CNC kit (available from 15 December, delivery date unknown)
 - [x] Switch from rear docks to front docks, six tools
+- [x] Choose the crossbar: "Chunky Alpaca" front idlers with crossbar adapter
+- [x] Draw the dock plate for eight stations
+- [x] Choose the tool electronics: 2x Chameleon X5
+- [x] Choose the power supply: LRS-600-24
 
 ## Phases
 
@@ -29,7 +35,7 @@ Last update: 2026-12-13. Phases follow the [build plan](https://github.com/berte
 - [ ] 1: Print and order
 - [ ] 2: Bench test
 - [ ] 3: New head, one tool
-- [ ] 4: Front rail
+- [ ] 4: Front crossbar
 - [ ] 5: First dock
 - [ ] 6: Six docks
 - [ ] 7: Multi-tool configuration

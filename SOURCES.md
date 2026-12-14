@@ -33,32 +33,8 @@ Where every collected file came from. All copied sources are GPL-3.0.
 | `cad/toolhead/parts/p7-swing-lever-inner.step` | `m3dp/cad/m3dp_cnc_6_p7.step` | names translated to English |
 | `cad/toolhead/parts/p8-swing-arm-printed-one-piece.step` | `m3dp/cad/m3dp_cnc_6_p8.step` | names translated to English |
 | `cad/toolhead/parts/all-parts.step` | `m3dp/cad/m3dp_cnc_6.11.step` | names translated to English |
-| `cad/dock/front-dock-4-station-6.11.step` | `m3dp/cad/dock-6.11-EN.STEP` | upstream front dock, 30 mm pitch; names translated to English |
-| `cad/dock/two-station-module/two-station-dock.step` | `m3dp/cad/printed-6.11/voron-integration/dock/two-station-raised-rail-dock-prototype.step` | front-mounted prototype |
-| `cad/dock/two-station-module/two-station-dock.FCStd` | `m3dp/cad/printed-6.11/voron-integration/dock/two-station-raised-rail-dock-prototype.FCStd` | FreeCAD source |
-| `cad/dock/two-station-module/fan-retainer-left.step` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-left.step` | front-mounted prototype |
-| `cad/dock/two-station-module/fan-retainer-left.FCStd` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-left.FCStd` | FreeCAD source |
-| `cad/dock/two-station-module/fan-retainer-middle.step` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-middle.step` | front-mounted prototype |
-| `cad/dock/two-station-module/fan-retainer-middle.FCStd` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-middle.FCStd` | FreeCAD source |
-| `cad/dock/two-station-module/fan-retainer-right.step` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-right.step` | front-mounted prototype |
-| `cad/dock/two-station-module/fan-retainer-right.FCStd` | `m3dp/cad/printed-6.11/voron-integration/dock/fan-retainer-right.FCStd` | FreeCAD source |
-| `cad/dock/two-station-module/notes.md` | `m3dp/cad/printed-6.11/voron-integration/dock/modular-dock-notes.md` | unchanged; its relative links refer to files in the source repo |
-| `cad/dock/front-rail/front-rail-support-left.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.step` | never printed or tested |
-| `cad/dock/front-rail/front-rail-support-left.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.FCStd` | FreeCAD source |
-| `stl/dock/front-rail-support-left.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-left.stl` |  |
-| `cad/dock/front-rail/front-rail-support-right.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.step` | never printed or tested |
-| `cad/dock/front-rail/front-rail-support-right.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.FCStd` | FreeCAD source |
-| `stl/dock/front-rail-support-right.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-right.stl` |  |
-| `cad/dock/front-rail/front-gantry-fit-coupon.step` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.step` | never printed or tested |
-| `cad/dock/front-rail/front-gantry-fit-coupon.FCStd` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.FCStd` | FreeCAD source |
 | `stl/coupons/front-gantry-fit-coupon.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.stl` |  |
-| `cad/dock/front-rail/notes.md` | `m3dp/cad/printed-6.11/voron-integration/rail/front-rail-support-notes.md` | unchanged; the scripts it mentions are in the source repo |
-| `cad/dock/front-rail/REFERENCE-ATTRIBUTION.md` | `m3dp/cad/printed-6.11/voron-integration/rail/REFERENCE-ATTRIBUTION.md` | unchanged; the supports are built on [VoronDesign/Voron-2](https://github.com/VoronDesign/Voron-2) geometry (GPL-3.0) |
 | `stl/hotend-module/hotend-holder.stl` | `stl/hotend-holder.stl` | unmodified upstream geometry |
-| `stl/dock/two-station-dock.stl` | `stl/two-station-dock.stl` |  |
-| `stl/dock/fan-retainer-left.stl` | `stl/fan-retainer-left.stl` |  |
-| `stl/dock/fan-retainer-middle.stl` | `stl/fan-retainer-middle.stl` |  |
-| `stl/dock/fan-retainer-right.stl` | `stl/fan-retainer-right.stl` |  |
 | `stl/coupons/insert-coupon-4p3.stl` | `stl/coupons/insert-coupon-4p3.stl` |  |
 | `stl/coupons/insert-coupon-4p4.stl` | `stl/coupons/insert-coupon-4p4.stl` |  |
 | `stl/coupons/insert-coupon-4p5.stl` | `stl/coupons/insert-coupon-4p5.stl` |  |
@@ -85,14 +61,25 @@ Where every collected file came from. All copied sources are GPL-3.0.
 
 | File | Derived from |
 |---|---|
+| `cad/dock/8-tool dock.step`, `stl/dock/8-tool dock.stl` | Own drawing by bertenvdb, derived from [Printables: Cxchanger Dock](https://www.printables.com/model/1904859-cxchanger-dock) by Heng Chan Raksmey, a remix of CxChanger (GPL-3.0). License of that page not verified yet |
 | `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
 | `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
+
+## Used, download yourself
+
+Part of this build but not in this repository, because no license was verified.
+
+| Source | Used for |
+|---|---|
+| [Voron 2.4 CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn | Front idlers and crossbar bracket |
+| [Cover for "Chunky Alpaca" Tensioners](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) by Zett | Idler covers |
+
+The front adapter is a remix of the ["Chunky Alpaca" tensioners](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners) by TheVoronModder.
 
 ## Looked at, not copied
 
 | Source | Why |
 |---|---|
-| [Printables: CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn | Crossbar bracket for six tools on "Chunky Alpaca" front idlers. No license shown on the page; link only |
 | [MakerWorld cx330MOD, USB-C + Bowden module](https://makerworld.com/en/models/3136895-multi-color-hotend-module-for-heat-exchanger-cx330) | CC BY-NC-SA, so not redistributed here. Needed for this build |
 | [windy0220/VoronTrident-MultiHotend](https://github.com/windy0220/VoronTrident-MultiHotend) @ `5296535` | No license file. Five-tool Klipper config for the USB-C modules |
 | [Twenty-oz/The-Mothership](https://github.com/Twenty-oz/The-Mothership) @ `0b962dd` | Only a README and placeholders; no license |
