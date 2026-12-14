@@ -1,6 +1,6 @@
 # Sources
 
-Where every collected file came from. All copied sources are GPL-3.0.
+Where every collected file came from. All copied sources are GPL-3.0, except the parts in `stl/crossbar`, which are CC BY 4.0.
 
 **Modified in December 2026:** non-English names inside STEP files and comments in `toolchange.cfg` were translated into English, files were renamed and moved, and one STL was exported from a STEP assembly. Geometry and code are unchanged.
 
@@ -33,15 +33,7 @@ Where every collected file came from. All copied sources are GPL-3.0.
 | `cad/toolhead/parts/p7-swing-lever-inner.step` | `m3dp/cad/m3dp_cnc_6_p7.step` | names translated to English |
 | `cad/toolhead/parts/p8-swing-arm-printed-one-piece.step` | `m3dp/cad/m3dp_cnc_6_p8.step` | names translated to English |
 | `cad/toolhead/parts/all-parts.step` | `m3dp/cad/m3dp_cnc_6.11.step` | names translated to English |
-| `stl/coupons/front-gantry-fit-coupon.stl` | `m3dp/cad/printed-6.11/voron-integration/rail/front-gantry-fit-coupon.stl` |  |
 | `stl/hotend-module/hotend-holder.stl` | `stl/hotend-holder.stl` | unmodified upstream geometry |
-| `stl/coupons/insert-coupon-4p3.stl` | `stl/coupons/insert-coupon-4p3.stl` |  |
-| `stl/coupons/insert-coupon-4p4.stl` | `stl/coupons/insert-coupon-4p4.stl` |  |
-| `stl/coupons/insert-coupon-4p5.stl` | `stl/coupons/insert-coupon-4p5.stl` |  |
-| `stl/coupons/insert-coupon-4p6.stl` | `stl/coupons/insert-coupon-4p6.stl` |  |
-| `stl/coupons/insert-coupon-4p7.stl` | `stl/coupons/insert-coupon-4p7.stl` |  |
-| `stl/coupons/2510-cage-fit-coupon.stl` | `stl/coupons/2510-cage-fit-coupon.stl` |  |
-| `stl/coupons/raised-2020-saddle-fit-coupon.stl` | `stl/coupons/raised-2020-saddle-fit-coupon.stl` |  |
 
 ## ers-ye/cxchanger
 
@@ -61,20 +53,13 @@ Where every collected file came from. All copied sources are GPL-3.0.
 
 | File | Derived from |
 |---|---|
-| `cad/dock/8-tool dock.step`, `stl/dock/8-tool dock.stl` | Own drawing by bertenvdb, derived from [Printables: Cxchanger Dock](https://www.printables.com/model/1904859-cxchanger-dock) by Heng Chan Raksmey, a remix of CxChanger (GPL-3.0). License of that page not verified yet |
+| `cad/dock/8-tool dock.step`, `stl/dock/8-tool dock.stl` | Own drawing by bertenvdb, derived from [Printables: Cxchanger Dock](https://www.printables.com/model/1904859-cxchanger-dock) by Heng Chan Raksmey, a remix of CxChanger. GPL-3.0, as is this derivative (modified December 2026) |
 | `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
 | `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
 
-## Used, download yourself
+## Third-party parts under CC BY 4.0
 
-Part of this build but not in this repository, because no license was verified.
-
-| Source | Used for |
-|---|---|
-| [Voron 2.4 CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) by Khánh Nguyễn | Front idlers and crossbar bracket |
-| [Cover for "Chunky Alpaca" Tensioners](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners) by Zett | Idler covers |
-
-The front adapter is a remix of the ["Chunky Alpaca" tensioners](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners) by TheVoronModder.
+[`stl/crossbar`](stl/crossbar) holds the front idlers, idler covers and crossbar bracket, by Khánh Nguyễn ([front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter)) and Zett ([cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners)), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Files and authors are listed in [stl/crossbar/README.md](stl/crossbar/README.md).
 
 ## Looked at, not copied
 

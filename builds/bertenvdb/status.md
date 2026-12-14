@@ -14,7 +14,6 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 - [ ] Probe and X carriage: own carriage with Cartographer (current plan), or keep TAP
 - [ ] Dock spacing: about 31 mm per station; check neighbour clearance with the USB-C module
 - [ ] Eight positions in the rear panel and fanny pack, or six
-- [ ] License of the Printables crossbar and dock sources
 - [ ] Second toolboard for the new head, so the StealthBurner stays complete as fallback (Nitehawk-36 proposed)
 - [ ] ECAS04 instead of PC4-M6 on the modules (proposed)
 - [ ] Exact D2F variant and ball diameter (D2F-01F suggested)
@@ -28,6 +27,7 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 - [x] Draw the dock plate for eight stations
 - [x] Choose the tool electronics: 2x Chameleon X5
 - [x] Choose the power supply: LRS-600-24
+- [x] Check the licenses of the Printables sources
 
 ## Phases
 
@@ -39,3 +39,4 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 - [ ] 5: First dock
 - [ ] 6: Six docks
 - [ ] 7: Multi-tool configuration
+- [ ] Publish remixes of the used designs, once everything is drawn and tested
