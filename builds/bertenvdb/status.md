@@ -4,7 +4,7 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 
 ## Now
 
-- [ ] Draw the rear wall panel (6x PC4-M6)
+- [ ] Draw the rear wall panel (8x PC4-M6)
 - [ ] Draw the fanny pack
 - [ ] Draw the bottom part of the dock
 - [ ] Complete the BOM with the hardware for the crossbar and the dock
@@ -12,8 +12,8 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 ## Open decisions
 
 - [ ] Probe and X carriage: own carriage with Cartographer (current plan), or keep TAP
-- [ ] Dock spacing: about 31 mm per station; check neighbour clearance with the USB-C module
-- [ ] Eight positions in the rear panel and fanny pack, or six
+- [ ] Dock spacing: about 31 mm per station, at most about 50 mm with eight tools. Check with the USB-C module before building on eight
+- [ ] Dock fan board at the front: power and data wiring
 - [ ] Second toolboard for the new head, so the StealthBurner stays complete as fallback (Nitehawk-36 proposed)
 - [ ] ECAS04 instead of PC4-M6 on the modules (proposed)
 - [ ] Exact D2F variant and ball diameter (D2F-01F suggested)
@@ -28,6 +28,7 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 - [x] Choose the tool electronics: 2x Chameleon X5
 - [x] Choose the power supply: LRS-600-24
 - [x] Check the licenses of the Printables sources
+- [x] Go from six to eight tools and docks
 
 ## Phases
 
@@ -37,6 +38,6 @@ Last update: 2026-12-14. Phases follow the [build plan](https://github.com/berte
 - [ ] 3: New head, one tool
 - [ ] 4: Front crossbar
 - [ ] 5: First dock
-- [ ] 6: Six docks
+- [ ] 6: Eight docks
 - [ ] 7: Multi-tool configuration
 - [ ] Publish remixes of the used designs, once everything is drawn and tested

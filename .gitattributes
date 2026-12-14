@@ -1,3 +1,4 @@
 *.step -text
 *.stl binary
 *.FCStd binary
+*.sc binary
