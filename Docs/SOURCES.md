@@ -57,6 +57,7 @@ Where every collected file came from. All copied sources are GPL-3.0, except the
 | `builds/bertenvdb/design/voron-cxchanger.sc` | Own CAD project by bertenvdb. Contains the 8-station dock (GPL-3.0, above) and a downloaded 2020 profile model whose origin and license are not recorded |
 | `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
 | `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
+| `Code/klipper/cxchanger/macros/dock.cfg`, `Code/klipper/cxchanger/docks.cfg` (motion parameters) | Dock motion sequence modelled on [`klipper/toolchange.cfg`](https://github.com/cx330-TXY/CxChanger/blob/main/klipper/toolchange.cfg) (cx330-TXY), rewritten for this configuration. GPL-3.0 |
 
 ## Third-party parts under CC BY 4.0
 
