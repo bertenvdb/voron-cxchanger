@@ -1,20 +1,20 @@
 # Voron-CxChanger
 
-An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived printers, based on [CxChanger](https://github.com/cx330-TXY/CxChanger) 6.11.
+A hotend changer with **front docks**, four tools first and eight later, for the Voron 2.4 and derived printers, based on [CxChanger](https://github.com/cx330-TXY/CxChanger) 6.11.
 
 > [!WARNING]
 > **Work in progress, not buildable yet.** The X carriage is not designed, the docks are not checked with the USB-C module, and nothing has been tested. Do not order or print from this repository yet.
 
 ## Key points
 
-- Eight tools, docked at the front on a crossbar carried by replacement front idlers. Stock XY joints and frame.
-- Docks taken from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig). Whether eight stations with USB-C modules fit on the crossbar is not verified.
+- Four tools first, eight later, docked at the front on a crossbar carried by replacement front idlers. Stock XY joints and frame.
+- Docks taken from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig). Whether the stations with USB-C modules fit on the crossbar, especially eight of them, is not verified.
 - Y travel left with this crossbar and dock: not determined yet.
 - CNC head mechanism with one shared extruder.
 - USB-C on every hotend module; an ECAS04 collet for the tube is proposed.
 - Cartographer probe.
 - Toolhead umbilical in one piece: from the head past the rear right A/B drive and through the Z chain to the electronics bay.
-- Top hat rear wall with 8x PC4-M6 and cable holes; two tool controller boards and the filament sensors in a "fanny pack" behind it.
+- One enclosure as the inlet into the print chamber for the bowden tubes and tool umbilicals. It holds the electronics (a FYSETC Chameleon X5) and has room for eight modified Mellow MDM filament sensors.
 - A 600 W power supply instead of the usual 200 W one.
 
 ## Documentation
@@ -42,7 +42,7 @@ An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived prin
 
 ## Klipper configuration
 
-Copy [`Code/klipper/cxchanger`](Code/klipper/cxchanger) next to `printer.cfg` and add `[include cxchanger/cxchanger.cfg]`. It is written for two tools and a per-tool CAN board, and has **not been tested**. Check `pins.cfg` and `docks.cfg` first: mainboard pins and dock coordinates are placeholders.
+Copy [`Code/klipper/cxchanger`](Code/klipper/cxchanger) next to `printer.cfg` and add `[include cxchanger/cxchanger.cfg]`. It is written for two tools on purpose; add more by copying the per-tool blocks. It still assumes a CAN board per tool and one shared filament sensor, not the Chameleon X5, and has **not been tested**. Check `pins.cfg` and `docks.cfg` first: mainboard pins and dock coordinates are placeholders.
 
 Found a problem? [Open an issue](https://github.com/bertenvdb/voron-cxchanger/issues/new/choose).
 
