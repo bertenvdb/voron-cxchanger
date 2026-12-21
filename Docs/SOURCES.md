@@ -1,71 +1,76 @@
 # Sources
 
-Where every collected file came from. All copied sources are GPL-3.0, except the parts in `stl/crossbar`, which are CC BY 4.0, and a profile model inside a personal CAD project (see Derived here).
+Origin and license of the files in this repository that are not entirely own work, plus the own designs that could be mistaken for someone else's. The repository is GPL-3.0 ([LICENSE](../LICENSE)) **except where a section below says otherwise**.
 
-**Modified in December 2026:** non-English names inside STEP files and comments in `toolchange.cfg` were translated into English, files were renamed and moved, and one STL was exported from a STEP assembly. Geometry and code are unchanged.
+## CxChanger and derivatives (GPL-3.0)
 
-| Source | Commit | License |
-|---|---|---|
-| [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger) | f5e88ce (2026-09-29) | GPL-3.0 |
-| [minimal3dp/m3dp-changer](https://github.com/minimal3dp/m3dp-changer) | 85e463b (2026-11-01) | GPL-3.0 |
-| [ers-ye/cxchanger](https://github.com/ers-ye/cxchanger) | bb4e26e (2026-12-10) | GPL-3.0 |
-
-## cx330-TXY/CxChanger
-
-| File here | Original | Remarks |
-|---|---|---|
-| `LICENSE` | `LICENSE` |  |
-
-## minimal3dp/m3dp-changer
-
-| File here | Original | Remarks |
-|---|---|---|
-| `cad/toolhead/printhead-6.11.step` | `m3dp/cad/printhead-6.11-corrected-EN.STEP` | corrected upstream 6.11 head; names translated to English |
-| `cad/toolhead/parts/p1-top-magnet-plate.step` | `m3dp/cad/m3dp_cnc_6_p1.step` | names translated to English |
-| `cad/toolhead/parts/p2-spring-support-plate.step` | `m3dp/cad/m3dp_cnc_6_p2.step` | names translated to English |
-| `cad/toolhead/parts/p3-cover-left.step` | `m3dp/cad/m3dp_cnc_6_p3.step` | names translated to English |
-| `cad/toolhead/parts/p4-cover-right.step` | `m3dp/cad/m3dp_cnc_6_p4.step` | names translated to English |
-| `cad/toolhead/parts/p5-back-plate-trident.step` | `m3dp/cad/m3dp_cnc_6_p5.step` | names translated to English |
-| `cad/toolhead/parts/p6-swing-lever-outer.step` | `m3dp/cad/m3dp_cnc_6_p6.step` | names translated to English |
-| `cad/toolhead/parts/p7-swing-lever-inner.step` | `m3dp/cad/m3dp_cnc_6_p7.step` | names translated to English |
-| `cad/toolhead/parts/p8-swing-arm-printed-one-piece.step` | `m3dp/cad/m3dp_cnc_6_p8.step` | names translated to English |
-| `cad/toolhead/parts/all-parts.step` | `m3dp/cad/m3dp_cnc_6.11.step` | names translated to English |
-| `stl/hotend-module/hotend-holder.stl` | `stl/hotend-holder.stl` | unmodified upstream geometry |
-
-## ers-ye/cxchanger
-
-| File here | Original | Remarks |
-|---|---|---|
-| `cad/toolhead/experimental/top-magnet-plate-test-revision.step` | [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | marked as a test revision by its author; names translated to English |
-| `cad/toolhead/experimental/swing-arm-layout2-front-cutout.step` | [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | variant; names translated to English |
-| `alternatives/rear-docks/cad/cnc-xy-plates/rear-universal-carbon-aluminium.step` | `Rear-Mounted-CNC-Version/Rear CNC Carbon Fiber and Aluminum Universal.step` | names translated to English |
-| `alternatives/rear-docks/cad/cnc-xy-plates/rear-upper-left-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Left M3.step` | names translated to English |
-| `alternatives/rear-docks/cad/cnc-xy-plates/rear-upper-right-m3.step` | `Rear-Mounted-CNC-Version/Rear Upper Right M3.step` | names translated to English |
-| `alternatives/rear-docks/cad/cnc-xy-plates/rear-lower-left-m3-variant-1.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 1).step` | names translated to English |
-| `alternatives/rear-docks/cad/cnc-xy-plates/rear-lower-left-m3-variant-2.step` | `Rear-Mounted-CNC-Version/Rear Lower Left M3 (Variant 2).step` | names translated to English |
-| `alternatives/rear-docks/cad/rear-gantry-assembly-250.step` | [rear-variant `.7z` archive](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AFsb%E5%A4%96%E5%A3%B3%E7%89%88%E6%9C%AC.7z), the only STEP file inside | 250-size gantry, no docks; names translated to English |
-| `alternatives/rear-docks/stl/rear-printed-parts.stl` | [original file (Chinese name)](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF%E5%AE%8C%E6%95%B4%E5%85%A8%E5%A5%97%20%E4%BF%AE%E5%A4%8D%E7%89%88%E6%9C%AC.stl) | 15 separate bodies, unlabelled |
-
-## Derived here
-
-| File | Derived from |
+| Source | Commit |
 |---|---|
-| `cad/dock/8-tool dock.step`, `stl/dock/8-tool dock.stl` | Own drawing by bertenvdb, derived from [Printables: Cxchanger Dock](https://www.printables.com/model/1904859-cxchanger-dock) by Heng Chan Raksmey, a remix of CxChanger. GPL-3.0, as is this derivative (modified December 2026) |
-| `builds/bertenvdb/design/voron-cxchanger.sc` | Own CAD project by bertenvdb. Contains the 8-station dock (GPL-3.0, above) and a downloaded 2020 profile model whose origin and license are not recorded |
-| `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
-| `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
-| `Code/klipper/cxchanger/macros/dock.cfg`, `Code/klipper/cxchanger/docks.cfg` (motion parameters) | Dock motion sequence modelled on [`klipper/toolchange.cfg`](https://github.com/cx330-TXY/CxChanger/blob/main/klipper/toolchange.cfg) (cx330-TXY), rewritten for this configuration. GPL-3.0 |
+| [cx330-TXY/CxChanger](https://github.com/cx330-TXY/CxChanger) | f5e88ce (2026-09-29) |
+| [minimal3dp/m3dp-changer](https://github.com/minimal3dp/m3dp-changer) | 85e463b (2026-11-01) |
+| [ers-ye/cxchanger](https://github.com/ers-ye/cxchanger) | bb4e26e (2026-12-10) |
 
-## Third-party parts under CC BY 4.0
+Modified in December 2026: non-English names inside STEP files were translated into English, and files were renamed and moved. Geometry is unchanged.
 
-[`stl/crossbar`](stl/crossbar) holds the front idlers, idler covers and crossbar bracket, by Khánh Nguyễn ([front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter)) and Zett ([cover](https://www.printables.com/model/817589-cover-for-chunky-alpaca-tensioners)), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Files and authors are listed in [stl/crossbar/README.md](stl/crossbar/README.md).
+| File here | Original | Remarks |
+|---|---|---|
+| `LICENSE` | cx330-TXY: `LICENSE` | |
+| `3D/Designs/toolhead/printhead-6.11.step` | minimal3dp: `m3dp/cad/printhead-6.11-corrected-EN.STEP` | corrected upstream 6.11 head |
+| `3D/Designs/toolhead/parts/p1-top-magnet-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p1.step` | |
+| `3D/Designs/toolhead/parts/p2-spring-support-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p2.step` | |
+| `3D/Designs/toolhead/parts/p3-cover-left.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p3.step` | |
+| `3D/Designs/toolhead/parts/p4-cover-right.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p4.step` | |
+| `3D/Designs/toolhead/parts/p5-back-plate-trident.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p5.step` | |
+| `3D/Designs/toolhead/parts/p6-swing-lever-outer.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p6.step` | |
+| `3D/Designs/toolhead/parts/p7-swing-lever-inner.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p7.step` | |
+| `3D/Designs/toolhead/parts/p8-swing-arm-printed-one-piece.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p8.step` | |
+| `3D/Designs/toolhead/parts/all-parts.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6.11.step` | |
+| `3D/Designs/toolhead/experimental/top-magnet-plate-test-revision.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | marked as a test revision by its author |
+| `3D/Designs/toolhead/experimental/swing-arm-layout2-front-cutout.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | variant |
+| `Code/klipper/cxchanger/macros/dock.cfg`, `Code/klipper/cxchanger/docks.cfg` (motion parameters) | cx330-TXY: [`klipper/toolchange.cfg`](https://github.com/cx330-TXY/CxChanger/blob/main/klipper/toolchange.cfg) | motion sequence modelled on it, rewritten for this configuration |
 
-## Looked at, not copied
+## Front idlers and crossbar adapters (CC BY 4.0)
 
-| Source | Why |
+| File here | Author | Source |
+|---|---|---|
+| `3D/STL/crossbar/front_idler_body_x2.stl` | Khánh Nguyễn | [Voron 2.4 CxChanger front adapter](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter) |
+| `3D/STL/crossbar/front_idler_tension_plate_x2.stl` | Khánh Nguyễn | same |
+| `3D/STL/crossbar/front_idler_bearing_pack_x2.stl` | Khánh Nguyễn | same |
+| `3D/STL/crossbar/crossbar_adapter_left.stl` | Khánh Nguyễn | same |
+| `3D/STL/crossbar/crossbar_adapter_right.stl` | Khánh Nguyễn | same |
+
+The front adapter is a remix of the Chunky Alpaca tensioners below. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some files are renamed.
+
+## Front idler cover (CC BY 4.0)
+
+| File here | Author | Source |
+|---|---|---|
+| `3D/STL/crossbar/[a]_front_idler_tension_plate_cover_x2.stl` | TheVoronModder | [Voron 2.4 / Trident "Chunky Alpaca" tensioners](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners) |
+
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The file is renamed.
+
+## Docks (CC BY-NC 4.0, no commercial use)
+
+| File here | Original | Changes |
+|---|---|---|
+| `Source Files/cx_changer_for_ratrig.step` | [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) by Jung Gun Ahn (@JungGunAhn_908912) | renamed |
+| `3D/Designs/docks.step` | same | docks extracted from the model |
+
+License: [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+## Vendor files without a license (not GPL)
+
+No license is stated for these, so this repository grants no rights to them.
+
+| File here | Owner | Source | Changes |
+|---|---|---|---|
+| `3D/Designs/filament_motion_sensor/encoder_5_3.5mm.stp` | Mellow | [Mellow FLY-MDM documentation](https://mellow.klipper.cn/en/docs/ProductDoc/ExtensionBoard/fly-mdm/build) | none |
+| `3D/STL/cxchanger.3mf` (filament sensor housing parts) | Mellow (original design) | same | modified; the file is a work-in-progress OrcaSlicer project |
+| `3D/Designs/chameleon x5/Chameleon X5 - IO Board.step` | FYSETC | [FYSETC/CHAMELEON_X5](https://github.com/FYSETC/CHAMELEON_X5) `X5 IO Board/X5_IO_V1B.step` | renamed |
+
+## Own work
+
+| File | Remarks |
 |---|---|
-| [MakerWorld cx330MOD, USB-C + Bowden module](https://makerworld.com/en/models/3136895-multi-color-hotend-module-for-heat-exchanger-cx330) | CC BY-NC-SA, so not redistributed here. Needed for this build |
-| [windy0220/VoronTrident-MultiHotend](https://github.com/windy0220/VoronTrident-MultiHotend) @ `5296535` | No license file. Five-tool Klipper config for the USB-C modules |
-| [Twenty-oz/The-Mothership](https://github.com/Twenty-oz/The-Mothership) @ `0b962dd` | Only a README and placeholders; no license |
-| [alans3dlab/toolhead-350-changer](https://github.com/alans3dlab/toolhead-350-changer) @ `2833417` | Dock is fixed to the frame, not to the gantry |
-| [jaak0b/Ronin](https://github.com/jaak0b/Ronin) @ `88ff8c3` | Own coupling and backplate; nothing interchanges with CxChanger |
+| `3D/Designs/chameleon x5/Chameleon X5 - Main Board.step` | generated with Claude from the board documentation |
+| `3D/Designs/Controller Assembly.step` | own design; includes vendor models that are not covered by the GPL: a McMaster-Carr fan, and circuit board parts that appear to come from the FYSETC IO board file |

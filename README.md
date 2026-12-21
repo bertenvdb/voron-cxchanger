@@ -3,12 +3,12 @@
 An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived printers, based on [CxChanger](https://github.com/cx330-TXY/CxChanger) 6.11.
 
 > [!WARNING]
-> **Work in progress, not buildable yet.** The X carriage is not designed, the dock is incomplete and not checked with the USB-C module, and nothing has been tested. Do not order or print from this repository yet.
+> **Work in progress, not buildable yet.** The X carriage is not designed, the docks are not checked with the USB-C module, and nothing has been tested. Do not order or print from this repository yet.
 
 ## Key points
 
 - Eight tools, docked at the front on a crossbar carried by replacement front idlers. Stock XY joints and frame.
-- Dock drawn at about 31 mm per station. Whether USB-C modules fit at that spacing is not verified, and eight tools depend on it.
+- Docks taken from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig). Whether eight stations with USB-C modules fit on the crossbar is not verified.
 - Y travel left with this crossbar and dock: not determined yet.
 - CNC head mechanism with one shared extruder.
 - USB-C on every hotend module; an ECAS04 collet for the tube is proposed.
@@ -16,7 +16,6 @@ An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived prin
 - Toolhead umbilical in one piece: from the head past the rear right A/B drive and through the Z chain to the electronics bay.
 - Top hat rear wall with 8x PC4-M6 and cable holes; two tool controller boards and the filament sensors in a "fanny pack" behind it.
 - A 600 W power supply instead of the usual 200 W one.
-- Docks at the rear are parked as an option in [`alternatives/rear-docks`](alternatives/rear-docks).
 
 ## Documentation
 
@@ -35,15 +34,24 @@ An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived prin
 
 | Folder | Contents |
 |---|---|
-| [`cad`](cad) | Head, dock, X carriage, rear panel, fanny pack |
-| [`stl`](stl) | Printable meshes |
-| [`bom`](bom) | Bill of materials as CSV |
-| [`firmware`](firmware) | Klipper reference configuration |
-| [`alternatives`](alternatives) | Parked options, not part of the current design |
-| [`builds`](builds) | Personal build logs. Not part of the design |
+| [`3D/Designs`](3D/Designs) | CAD: toolhead, docks, controller assembly, Chameleon X5 boards, filament motion sensor |
+| [`3D/STL`](3D/STL) | Front idler and crossbar meshes, slicer project for the filament sensor |
+| [`Code/klipper`](Code/klipper) | Klipper configuration, see below |
+| [`Docs`](Docs) | [Sources](Docs/SOURCES.md) and [bill of materials](Docs/bom.csv) |
+| [`Source Files`](Source%20Files) | Downloaded models that designs here are taken from |
+
+## Klipper configuration
+
+Copy [`Code/klipper/cxchanger`](Code/klipper/cxchanger) next to `printer.cfg` and add `[include cxchanger/cxchanger.cfg]`. It is written for two tools and a per-tool CAN board, and has **not been tested**. Check `pins.cfg` and `docks.cfg` first: mainboard pins and dock coordinates are placeholders.
 
 Found a problem? [Open an issue](https://github.com/bertenvdb/voron-cxchanger/issues/new/choose).
 
 ## Credits and license
 
-[GPL-3.0](LICENSE). The hotend changer is designed by [cx330-TXY](https://github.com/cx330-TXY/CxChanger); files here also come from [minimal3dp/m3dp-changer](https://github.com/minimal3dp/m3dp-changer) and [ers-ye/cxchanger](https://github.com/ers-ye/cxchanger). The dock is an own drawing, derived from a [CxChanger dock remix](https://www.printables.com/model/1904859-cxchanger-dock) (GPL-3.0). Exception: the front idler and crossbar parts in [`stl/crossbar`](stl/crossbar) are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), by Khánh Nguyễn and Zett. File-by-file origin and changes: [SOURCES.md](SOURCES.md).
+[GPL-3.0](LICENSE), with the exceptions below. File-by-file origin and changes: [SOURCES.md](Docs/SOURCES.md).
+
+- The hotend changer is designed by [cx330-TXY](https://github.com/cx330-TXY/CxChanger). Toolhead files also come from [minimal3dp/m3dp-changer](https://github.com/minimal3dp/m3dp-changer) and [ers-ye/cxchanger](https://github.com/ers-ye/cxchanger) (all GPL-3.0).
+- Front idlers and crossbar adapters: [Khánh Nguyễn](https://www.printables.com/model/1919019-voron-24-cxchanger-front-adapter), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Front idler cover: [TheVoronModder](https://www.printables.com/model/678823-voron-24-trident-chunky-alpaca-tensioners), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Docks: [Jung Gun Ahn](https://www.printables.com/model/1939260-cxchanger-for-ratrig), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **No commercial use.**
+- Filament sensor (Mellow) and Chameleon X5 IO board (FYSETC): vendor files without a stated license, not covered by the GPL.
