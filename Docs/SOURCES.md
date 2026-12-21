@@ -1,6 +1,6 @@
 # Sources
 
-Where every collected file came from. All copied sources are GPL-3.0, except the parts in `stl/crossbar`, which are CC BY 4.0.
+Where every collected file came from. All copied sources are GPL-3.0, except the parts in `stl/crossbar`, which are CC BY 4.0, and a profile model inside a personal CAD project (see Derived here).
 
 **Modified in December 2026:** non-English names inside STEP files and comments in `toolchange.cfg` were translated into English, files were renamed and moved, and one STL was exported from a STEP assembly. Geometry and code are unchanged.
 
@@ -54,6 +54,7 @@ Where every collected file came from. All copied sources are GPL-3.0, except the
 | File | Derived from |
 |---|---|
 | `cad/dock/8-tool dock.step`, `stl/dock/8-tool dock.stl` | Own drawing by bertenvdb, derived from [Printables: Cxchanger Dock](https://www.printables.com/model/1904859-cxchanger-dock) by Heng Chan Raksmey, a remix of CxChanger. GPL-3.0, as is this derivative (modified December 2026) |
+| `builds/bertenvdb/design/voron-cxchanger.sc` | Own CAD project by bertenvdb. Contains the 8-station dock (GPL-3.0, above) and a downloaded 2020 profile model whose origin and license are not recorded |
 | `stl/toolhead/part-cooling-duct.stl` | Mesh export of the part "Part cooling duct (modified)" in `cad/toolhead/printhead-6.11.step` |
 | `alternatives/rear-docks/firmware/rear-dock-motion-parameters.cfg` | Translation of the [rear dock motion parameter file](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/%E5%90%8E%E7%BD%AE%E6%8D%A2%E7%83%AD%E7%AB%AF/dock_motion_parameters.txt) (ers-ye) |
 

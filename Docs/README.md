@@ -1,20 +1,20 @@
 # Voron-CxChanger
 
-A 6-tool hotend changer with **front docks** for the Voron 2.4 and derived printers, based on [CxChanger](https://github.com/cx330-TXY/CxChanger) 6.11.
+An 8-tool hotend changer with **front docks** for the Voron 2.4 and derived printers, based on [CxChanger](https://github.com/cx330-TXY/CxChanger) 6.11.
 
 > [!WARNING]
 > **Work in progress, not buildable yet.** The X carriage is not designed, the dock is incomplete and not checked with the USB-C module, and nothing has been tested. Do not order or print from this repository yet.
 
 ## Key points
 
-- Six tools, docked at the front on a crossbar carried by replacement front idlers. Stock XY joints and frame.
-- Dock drawn for eight stations. Whether USB-C modules fit at that spacing is not verified.
+- Eight tools, docked at the front on a crossbar carried by replacement front idlers. Stock XY joints and frame.
+- Dock drawn at about 31 mm per station. Whether USB-C modules fit at that spacing is not verified, and eight tools depend on it.
 - Y travel left with this crossbar and dock: not determined yet.
 - CNC head mechanism with one shared extruder.
 - USB-C on every hotend module; an ECAS04 collet for the tube is proposed.
 - Cartographer probe.
 - Toolhead umbilical in one piece: from the head past the rear right A/B drive and through the Z chain to the electronics bay.
-- Top hat rear wall with 6x PC4-M6 and cable holes; two tool controller boards and the filament sensors in a "fanny pack" behind it.
+- Top hat rear wall with 8x PC4-M6 and cable holes; two tool controller boards and the filament sensors in a "fanny pack" behind it.
 - A 600 W power supply instead of the usual 200 W one.
 - Docks at the rear are parked as an option in [`alternatives/rear-docks`](alternatives/rear-docks).
 
@@ -26,7 +26,7 @@ A 6-tool hotend changer with **front docks** for the Voron 2.4 and derived print
 | [Docks](https://github.com/bertenvdb/voron-cxchanger/wiki/Docks) | Front crossbar, dock, station spacing |
 | [Electronics and wiring](https://github.com/bertenvdb/voron-cxchanger/wiki/Electronics-and-wiring) | Boards, wire counts, power, safety rules |
 | [Build plan](https://github.com/bertenvdb/voron-cxchanger/wiki/Build-plan) | Conversion order that keeps a single printer usable |
-| [Bill of materials](https://github.com/bertenvdb/voron-cxchanger/wiki/Bill-of-materials) | Parts for 6 tools |
+| [Bill of materials](https://github.com/bertenvdb/voron-cxchanger/wiki/Bill-of-materials) | Parts for 8 tools |
 | [Print list](https://github.com/bertenvdb/voron-cxchanger/wiki/Print-list) | What to print, and what not yet |
 | [Roadmap](https://github.com/bertenvdb/voron-cxchanger/wiki/Roadmap) | Milestones; work items are in [Issues](https://github.com/bertenvdb/voron-cxchanger/issues) |
 | [Changelog](https://github.com/bertenvdb/voron-cxchanger/wiki/Changelog) | What changed |
