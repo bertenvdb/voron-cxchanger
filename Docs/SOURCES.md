@@ -14,9 +14,6 @@ Where every collected file came from. All copied sources are GPL-3.0, except the
 
 | File here | Original | Remarks |
 |---|---|---|
-| `firmware/klipper/reference/upstream/printer.cfg` | `EN-translation/klipper/printer-EN.cfg` | upstream English version |
-| `firmware/klipper/reference/upstream/calibration.cfg` | `EN-translation/klipper/calibration-EN.cfg` | upstream English version |
-| `firmware/klipper/reference/upstream/toolchange.cfg` | `klipper/toolchange.cfg` | current version, translated here; code unchanged |
 | `LICENSE` | `LICENSE` |  |
 
 ## minimal3dp/m3dp-changer
