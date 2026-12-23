@@ -1,0 +1,34 @@
+# Designs
+
+## controller_assembly
+
+Enclosure that is mounted on the back of the top hat. It holds the Chameleon X5 main board and IO board, and has room for eight Mellow MDM filament runout/motion sensors. The MDM is modified so that eight fit side by side in the space of the standard cutout in the rear wall of the Voron 2.4. The rear wall of this top hat has the same cutout, but at the bottom of the panel. The enclosure therefore closes the print chamber and is the inlet for eight tools (bowden tube and umbilical). A 2510 fan cools the electronics.
+
+File: [`controller_assembly.step`](controller_assembly.step). The IO board model comes from [FYSETC](https://github.com/FYSETC/CHAMELEON_X5) and the MDM is based on a Mellow design; see [SOURCES.md](../../Docs/SOURCES.md).
+
+Components in the file. Names in the third column are the names in the STEP file, so you can find a part in your CAD program.
+
+| Component                               | Qty | Name in STEP file                         |
+| --------------------------------------- | ---:| ----------------------------------------- |
+| &emsp;**Enclosure**                     |     |                                           |
+| &emsp;&emsp;Case                        | 1   | `Case`                                    |
+| &emsp;&emsp;Main lid                    | 1   | `Main Lid`                                |
+| &emsp;&emsp;PSU lid                     | 1   | `PSU Lid`                                 |
+| &emsp;**Panels**                        |     |                                           |
+| &emsp;&emsp;Frame                       | 1   | `Frame`                                   |
+| &emsp;&emsp;Bowden panel                | 1   | `Bowden Panel`                            |
+| &emsp;&emsp;Cable panel                 | 1   | `Cable Panel`                             |
+| &emsp;&emsp;Strain relief               | 1   | (separate body in `Cable Panel`)          |
+| &emsp;&emsp;Bowden plug                 | 14  | (separate bodies in `Bowden Panel`)       |
+| &emsp;&emsp;Cable plug                  | 7   | (separate bodies in `Cable Panel`)        |
+| &emsp;**Filament motion sensors**       |     |                                           |
+| &emsp;&emsp;Assembly cover              | 1   | `FMS Cover`                               |
+| &emsp;&emsp;PCB cover                   | 1   | `pcb_cover`                               |
+| &emsp;&emsp;Main body                   | 1   | `main_body`                               |
+| &emsp;&emsp;Rear cover                  | 1   | `rear_cover`                              |
+| &emsp;&emsp;Upper cover                 | 1   | `upper_cover`                             |
+| &emsp;&emsp;Switch sensor trigger block | 1   | `switch_sensor_trigger_block`             |
+| &emsp;**Electronics**                   |     |                                           |
+| &emsp;&emsp;Fan 2510                    | 1   | `Fan 1939K18`                             |
+| &emsp;&emsp;Chameleon X5 main board     | 1   | `Chameleon_X5_main_board_with_components` |
+| &emsp;&emsp;Chameleon X5 IO board       | 1   | `Chameleon_X5_IO_board_V1B`               |

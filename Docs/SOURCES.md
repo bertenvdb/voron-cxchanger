@@ -54,7 +54,7 @@ License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The file is 
 | File here | Original | Changes |
 |---|---|---|
 | `Source Files/cx_changer_for_ratrig.step` | [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) by Jung Gun Ahn (@JungGunAhn_908912) | renamed |
-| `3D/Designs/docks.step` | same | docks extracted from the model |
+| `3D/Designs/tools_and_docks.step` | same | docks extracted from the model |
 
 License: [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
@@ -64,8 +64,7 @@ No license is stated for these, so this repository grants no rights to them.
 
 | File here | Owner | Source | Changes |
 |---|---|---|---|
-| `3D/Designs/filament_motion_sensor/encoder_5_3.5mm.stp` | Mellow | [Mellow FLY-MDM documentation](https://mellow.klipper.cn/en/docs/ProductDoc/ExtensionBoard/fly-mdm/build) | none |
-| `3D/STL/cxchanger.3mf` (filament sensor housing parts) | Mellow (original design) | same | modified; the file is a work-in-progress OrcaSlicer project |
+| `3D/STL/cxchanger.3mf` (filament sensor housing parts) | Mellow (original design) | [Mellow FLY-MDM documentation](https://mellow.klipper.cn/en/docs/ProductDoc/ExtensionBoard/fly-mdm/build) | modified; the file is a work-in-progress OrcaSlicer project |
 | `3D/Designs/chameleon x5/Chameleon X5 - IO Board.step` | FYSETC | [FYSETC/CHAMELEON_X5](https://github.com/FYSETC/CHAMELEON_X5) `X5 IO Board/X5_IO_V1B.step` | renamed |
 
 ## Own work
@@ -73,4 +72,4 @@ No license is stated for these, so this repository grants no rights to them.
 | File | Remarks |
 |---|---|
 | `3D/Designs/chameleon x5/Chameleon X5 - Main Board.step` | generated with Claude from the board documentation |
-| `3D/Designs/Controller Assembly.step` | own design; includes vendor models that are not covered by the GPL: a McMaster-Carr fan, and circuit board parts that appear to come from the FYSETC IO board file |
+| `3D/Designs/controller_assembly.step` | own design; includes vendor models that are not covered by the GPL: a McMaster-Carr fan, and circuit board parts that appear to come from the FYSETC IO board file |
