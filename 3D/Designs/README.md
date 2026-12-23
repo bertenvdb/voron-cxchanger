@@ -1,10 +1,18 @@
 # Designs
 
+## tools_and_docks
+
+Four dock stations at a pitch of 30 mm, 120 mm wide, extracted from [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) (CC BY-NC 4.0, no commercial use). File: [`tools_and_docks.step`](tools_and_docks.step). Origin: [SOURCES.md](../../Docs/SOURCES.md).
+
 ## controller_assembly
 
 Enclosure that is mounted on the back of the top hat. It holds the Chameleon X5 main board and IO board, and has room for eight Mellow MDM filament runout/motion sensors. The MDM is modified so that eight fit side by side in the space of the standard cutout in the rear wall of the Voron 2.4. The rear wall of this top hat has the same cutout, but at the bottom of the panel. The enclosure therefore closes the print chamber and is the inlet for eight tools (bowden tube and umbilical). A 2510 fan cools the electronics.
 
 File: [`controller_assembly.step`](controller_assembly.step). The IO board model comes from [FYSETC](https://github.com/FYSETC/CHAMELEON_X5) and the MDM is based on a Mellow design; see [SOURCES.md](../../Docs/SOURCES.md).
+
+### STL export
+
+`python3 3D/export_stl.py` writes the parts below the groups Enclosure, Panels and Filament motion sensors to `3D/STL`, named after the Component column and quantity. Only changed files are rewritten. Requirements and options: see the top of the script.
 
 Components in the file. Names in the third column are the names in the STEP file, so you can find a part in your CAD program.
 

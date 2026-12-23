@@ -54,7 +54,7 @@ Front crossbar on the gantry,"Front idler and crossbar hardware: bearings, pins,
 "Docks (from CxChanger for RatRig, to be completed)",Controller board for the dock fans,1,1,No,Idea: Adafruit Feather series board at the front; wiring not designed
 Enclosure (controller assembly),"Printed parts: case, lids, panels, strain relief, plugs, sensor housings",1,1,No,"15 STL files in 3D/STL/Enclosure, Panels and Filament motion sensors; plug quantities are in the file names (x14, x7)"
 Enclosure (controller assembly),Fan 2510 24 V (electronics cooling),1,1,No,The CAD model is a McMaster-Carr 1939K18; the fan type is not chosen
-Enclosure (controller assembly),FYSETC Chameleon X5 (main board and IO board),1,1,No,10 heater and 10 thermistor channels. On USB as USB-to-CAN bridge. The Klipper config does not support it yet
+Enclosure (controller assembly),FYSETC Chameleon X5 (main board and IO board),1,2,No,One board has 5 heater outputs and 5 thermistor inputs: enough for four tools (five with one spare). A second board over CAN is needed for eight tools. On USB as USB-to-CAN bridge. The Klipper config does not support it yet
 Enclosure (controller assembly),"Mellow FLY-MDM filament motion sensor, modified",4,8,No,Printed housing from 3D/STL/Filament motion sensors. Which Mellow parts are reused: to be completed
 Enclosure (controller assembly),Encoder disk 5 slots (Mellow encoder_5_3.5mm),4,8,No,Check: bought or printed
 Enclosure (controller assembly),PC4-M6 fitting,4,8,No,Check against the bowden panel in controller_assembly.step
@@ -63,6 +63,7 @@ Enclosure (controller assembly),USB-C panel socket,1,1,No,Carried over from the 
 Enclosure (controller assembly),"Inline fuse and holder, one per heater output",4,8,No,Carried over from the earlier fanny pack design. Heater draws 2 A at 24 V; rating to be chosen
 Toolhead electronics,USB toolboard with its own umbilical,1,1,No,Nitehawk-36 or Nitehawk SB v2; neither fit checked in CAD
 Power,Mean Well LRS-600-24 power supply,1,1,No,Replaces an LRS-200-24. About 480 W with eight tools: an LRS-450-24 is too small
+Power,"Fuse for the 24 V feed, at the power supply",1,1,No,20 A with 2.5 mm2 wire
 Power,Printed mounting brackets for the power supply,,,No,To be designed; larger than an LRS-200
 Power,24 V cable 2.5 mm2 to the enclosure,,,No,Length follows from routing
 Power,"Mains inlet fuse, 10 A slow-blow",1,1,No,230 V. Do not exceed the inlet rating
