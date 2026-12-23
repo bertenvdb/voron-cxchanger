@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the printable parts of 3D/Designs/controller_assembly.step to 3D/STL.
+"""Export the printable parts of 3D/CAD/controller_assembly.step to 3D/STL.
 
 Run it again after changing the STEP file: only files whose content changed are
 rewritten, so `git status` shows exactly the parts that changed.
@@ -8,7 +8,7 @@ rewritten, so `git status` shows exactly the parts that changed.
     python3 3D/export_stl.py --check     # only report, write nothing
 
 Output: 3D/STL/<Group>/<prefix>_<component>[_x<qty>].stl
-  - <component> is the name in the Component column of 3D/Designs/README.md,
+  - <component> is the name in the Component column of 3D/CAD/README.md,
     lowercase, spaces replaced by underscores.
   - _x<qty> is added when the quantity is not 1 (one STL of one part).
   - A part made of several bodies is exported as one STL.
@@ -52,8 +52,8 @@ from OCP.XCAFDoc import XCAFDoc_DocumentTool
 from OCP.collections import Sequence_TDF_Label
 
 HERE = Path(__file__).resolve().parent
-STEP = HERE / "Designs" / "controller_assembly.step"
-README = HERE / "Designs" / "README.md"
+STEP = HERE / "CAD" / "controller_assembly.step"
+README = HERE / "CAD" / "README.md"
 OUT = HERE / "STL"
 
 LINEAR_DEFLECTION = 0.01  # mm
@@ -186,7 +186,7 @@ def stl_bytes(shape):
 
 
 def readme_rows():
-    """Rows of the component table of 3D/Designs/README.md: {(group row, component): qty}."""
+    """Rows of the component table of 3D/CAD/README.md: {(group row, component): qty}."""
     rows, group = {}, None
     for line in README.read_text(encoding="utf-8").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]

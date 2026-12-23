@@ -34,7 +34,7 @@ A hotend changer with **front docks**, eight tools, for the Voron 2.4 and derive
 
 | Folder | Contents |
 |---|---|
-| [`3D/Designs`](3D/Designs) | CAD: toolhead, tools and docks, controller assembly, Chameleon X5 boards |
+| [`3D/CAD`](3D/CAD) | CAD: toolhead, tools and docks, controller assembly, Chameleon X5 boards |
 | [`3D/STL`](3D/STL) | Front idler and crossbar meshes, slicer project for the filament sensor |
 | [`Code/klipper`](Code/klipper) | Klipper configuration, see below |
 | [`Docs`](Docs) | [Sources](Docs/SOURCES.md) and [bill of materials](Docs/bom.csv) |

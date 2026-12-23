@@ -15,18 +15,18 @@ Modified in December 2026: non-English names inside STEP files were translated i
 | File here | Original | Remarks |
 |---|---|---|
 | `LICENSE` | cx330-TXY: `LICENSE` | |
-| `3D/Designs/toolhead/printhead-6.11.step` | minimal3dp: `m3dp/cad/printhead-6.11-corrected-EN.STEP` | corrected upstream 6.11 head |
-| `3D/Designs/toolhead/parts/p1-top-magnet-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p1.step` | |
-| `3D/Designs/toolhead/parts/p2-spring-support-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p2.step` | |
-| `3D/Designs/toolhead/parts/p3-cover-left.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p3.step` | |
-| `3D/Designs/toolhead/parts/p4-cover-right.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p4.step` | |
-| `3D/Designs/toolhead/parts/p5-back-plate-trident.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p5.step` | |
-| `3D/Designs/toolhead/parts/p6-swing-lever-outer.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p6.step` | |
-| `3D/Designs/toolhead/parts/p7-swing-lever-inner.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p7.step` | |
-| `3D/Designs/toolhead/parts/p8-swing-arm-printed-one-piece.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p8.step` | |
-| `3D/Designs/toolhead/parts/all-parts.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6.11.step` | |
-| `3D/Designs/toolhead/experimental/top-magnet-plate-test-revision.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | marked as a test revision by its author |
-| `3D/Designs/toolhead/experimental/swing-arm-layout2-front-cutout.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | variant |
+| `3D/CAD/toolhead/printhead-6.11.step` | minimal3dp: `m3dp/cad/printhead-6.11-corrected-EN.STEP` | corrected upstream 6.11 head |
+| `3D/CAD/toolhead/parts/p1-top-magnet-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p1.step` | |
+| `3D/CAD/toolhead/parts/p2-spring-support-plate.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p2.step` | |
+| `3D/CAD/toolhead/parts/p3-cover-left.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p3.step` | |
+| `3D/CAD/toolhead/parts/p4-cover-right.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p4.step` | |
+| `3D/CAD/toolhead/parts/p5-back-plate-trident.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p5.step` | |
+| `3D/CAD/toolhead/parts/p6-swing-lever-outer.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p6.step` | |
+| `3D/CAD/toolhead/parts/p7-swing-lever-inner.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p7.step` | |
+| `3D/CAD/toolhead/parts/p8-swing-arm-printed-one-piece.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6_p8.step` | |
+| `3D/CAD/toolhead/parts/all-parts.step` | minimal3dp: `m3dp/cad/m3dp_cnc_6.11.step` | |
+| `3D/CAD/toolhead/experimental/top-magnet-plate-test-revision.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | marked as a test revision by its author |
+| `3D/CAD/toolhead/experimental/swing-arm-layout2-front-cutout.step` | ers-ye: [`6.11 cnc.zip`](https://github.com/ers-ye/cxchanger/blob/bb4e26ea08d43a7905fb593b8b97678d546fd319/6.11%20cnc.zip), one member (Chinese name) | variant |
 | `Code/klipper/cxchanger/macros/dock.cfg`, `Code/klipper/cxchanger/docks.cfg` (motion parameters) | cx330-TXY: [`klipper/toolchange.cfg`](https://github.com/cx330-TXY/CxChanger/blob/main/klipper/toolchange.cfg) | motion sequence modelled on it, rewritten for this configuration |
 
 ## Front idlers and crossbar adapters (CC BY 4.0)
@@ -54,7 +54,7 @@ License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The file is 
 | File here | Original | Changes |
 |---|---|---|
 | `Source Files/cx_changer_for_ratrig.step` | [CxChanger for RatRig](https://www.printables.com/model/1939260-cxchanger-for-ratrig) by Jung Gun Ahn (@JungGunAhn_908912) | renamed |
-| `3D/Designs/tools_and_docks.step` | same | docks extracted from the model |
+| `3D/CAD/tools_and_docks.step` | same | docks extracted from the model |
 
 License: [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
@@ -65,11 +65,11 @@ No license is stated for these, so this repository grants no rights to them.
 | File here | Owner | Source | Changes |
 |---|---|---|---|
 | `3D/STL/cxchanger.3mf` (filament sensor housing parts) | Mellow (original design) | [Mellow FLY-MDM documentation](https://mellow.klipper.cn/en/docs/ProductDoc/ExtensionBoard/fly-mdm/build) | modified; the file is a work-in-progress OrcaSlicer project |
-| `3D/Designs/chameleon x5/Chameleon X5 - IO Board.step` | FYSETC | [FYSETC/CHAMELEON_X5](https://github.com/FYSETC/CHAMELEON_X5) `X5 IO Board/X5_IO_V1B.step` | renamed |
+| `3D/CAD/chameleon x5/Chameleon X5 - IO Board.step` | FYSETC | [FYSETC/CHAMELEON_X5](https://github.com/FYSETC/CHAMELEON_X5) `X5 IO Board/X5_IO_V1B.step` | renamed |
 
 ## Own work
 
 | File | Remarks |
 |---|---|
-| `3D/Designs/chameleon x5/Chameleon X5 - Main Board.step` | generated with Claude from the board documentation |
-| `3D/Designs/controller_assembly.step` | own design; includes vendor models that are not covered by the GPL: a McMaster-Carr fan, and circuit board parts that appear to come from the FYSETC IO board file |
+| `3D/CAD/chameleon x5/Chameleon X5 - Main Board.step` | generated with Claude from the board documentation |
+| `3D/CAD/controller_assembly.step` | own design; includes vendor models that are not covered by the GPL: a McMaster-Carr fan, and circuit board parts that appear to come from the FYSETC IO board file |

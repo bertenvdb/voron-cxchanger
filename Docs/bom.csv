@@ -46,11 +46,11 @@ USB-C and tube coupling per module (module design open),ECAS04 push-in collet wi
 USB-C and tube coupling per module (module design open),PC4-M6 fitting and M6 heat-set insert,4,8,No,Only if the module keeps PC4-M6 instead of ECAS04
 Front crossbar on the gantry,"Crossbar, 2020 extrusion, about 426 mm",1,1,No,Length derived from CAD: measure on the printer before cutting. Carried by the Chunky Alpaca based front idlers. Parts in hand
 Front crossbar on the gantry,"Front idler and crossbar hardware: bearings, pins, screws, inserts, nuts",,,No,Parts in hand
-"Docks (from CxChanger for RatRig, to be completed)","Round head pin with M3 female thread, OD 5, length 18-20",4,8,No,Sources disagree: 18 (upstream BOM) or 20 (upstream README). Upstream dock BOM; check against 3D/Designs/tools_and_docks.step
-"Docks (from CxChanger for RatRig, to be completed)",N52 magnet 6 x 4,4,8,No,Upstream dock BOM; check against 3D/Designs/tools_and_docks.step
-"Docks (from CxChanger for RatRig, to be completed)",2510 fan 24 V (dock cooling),4,8,No,Upstream dock BOM; check against 3D/Designs/tools_and_docks.step
-"Docks (from CxChanger for RatRig, to be completed)","Silicone strip 10 x 2 mm, about 160 mm",,1,No,Scaled from 120 mm for six stations; check against 3D/Designs/tools_and_docks.step
-"Docks (from CxChanger for RatRig, to be completed)","Dock screws, inserts and T-nuts",,,No,To be completed from 3D/Designs/tools_and_docks.step
+"Docks (from CxChanger for RatRig, to be completed)","Round head pin with M3 female thread, OD 5, length 18-20",4,8,No,Sources disagree: 18 (upstream BOM) or 20 (upstream README). Upstream dock BOM; check against 3D/CAD/tools_and_docks.step
+"Docks (from CxChanger for RatRig, to be completed)",N52 magnet 6 x 4,4,8,No,Upstream dock BOM; check against 3D/CAD/tools_and_docks.step
+"Docks (from CxChanger for RatRig, to be completed)",2510 fan 24 V (dock cooling),4,8,No,Upstream dock BOM; check against 3D/CAD/tools_and_docks.step
+"Docks (from CxChanger for RatRig, to be completed)","Silicone strip 10 x 2 mm, about 160 mm",,1,No,Scaled from 120 mm for six stations; check against 3D/CAD/tools_and_docks.step
+"Docks (from CxChanger for RatRig, to be completed)","Dock screws, inserts and T-nuts",,,No,To be completed from 3D/CAD/tools_and_docks.step
 "Docks (from CxChanger for RatRig, to be completed)",Controller board for the dock fans,1,1,No,Idea: Adafruit Feather series board at the front; wiring not designed
 Enclosure (controller assembly),"Printed parts: case, lids, panels, strain relief, plugs, sensor housings",1,1,No,"15 STL files in 3D/STL/Enclosure, Panels and Filament motion sensors; plug quantities are in the file names (x14, x7)"
 Enclosure (controller assembly),Fan 2510 24 V (electronics cooling),1,1,No,The CAD model is a McMaster-Carr 1939K18; the fan type is not chosen
